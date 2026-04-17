@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 300px; padding: 15px; text-align: center; background: #f8f9fa; }
+    h3 { margin-top: 0; color: #333; }
+    input { width: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; text-align: center; }
+    button { background: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-weight: bold; width: 90%; }
+    button:hover { background: #0056b3; }
+    #status { margin-top: 10px; font-size: 12px; color: green; }
+    .auto-fill-btn { background: #28a745; margin-top: 15px; }
+    .auto-fill-btn:hover { background: #218838; }
+  </style>
+</head>
+<body>
+  <h3>Self-Sovereign Vault</h3>
+  <p style="font-size: 13px; color: #666;">Enter your UPI Code to authorize automatic form filling.</p>
+  <input type="text" id="upiCode" placeholder="e.g. U2636001346" />
+  <button id="saveBtn">Save UPI Code</button>
+  <div id="status"></div>
+  
+  <hr style="margin: 20px 0; border: 0; border-top: 1px solid #ddd;">
+  <p style="font-size: 12px; color: #666;">Click below to magically fill the form on the current website!</p>
+  <button id="fillBtn" class="auto-fill-btn">Auto-Fill Form Now</button>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

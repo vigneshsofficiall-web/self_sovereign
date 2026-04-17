@@ -1,0 +1,77 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <title>URL Verification Tool</title>
+    <!-- Bootstrap core CSS -->
+    <link href="../static/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="../static/assets/css/fontawesome.css">
+    <link rel="stylesheet" href="../static/assets/css/templatemo-seo-dream.css">
+    <link rel="stylesheet" href="../static/assets/css/animated.css">
+    <link rel="stylesheet" href="../static/assets/css/owl.css">
+</head>
+
+<body>
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky wow slideInDown" data-wow-duration="0.75s" data-wow-delay="0s" style="background:#fff; box-shadow: 0px 0px 10px rgba(0,0,0,0.1);">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <a href="/" class="logo">
+              <h4>Self Sovereign Vault<img src="../static/assets/images/logo-icon.png" alt=""></h4>
+            </a>
+            <ul class="nav">
+              <li class="scroll-to-section"><a href="/userhome" class="active">Home</a></li>
+              <li class="scroll-to-section"><a href="/logout">Logout</a></li>
+            </ul>        
+            <a class='menu-trigger'><span>Menu</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <div style="min-height: 100vh; background-color: #f4f7f6; padding-top: 120px; padding-bottom: 50px;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div style="background: white; padding: 40px; border-radius: 10px; box-shadow: 0px 0px 15px rgba(0,0,0,0.1);">
+            <h3 class="mb-4 text-center" style="color:#333;">Manual URL Verification Tool</h3>
+            <p class="text-center text-muted mb-4">Instead of typing the long link in your browser, you can manually test any website URL right here.</p>
+            
+            <form action="/verify" method="GET" target="_blank">
+              <div class="form-group mb-4">
+                <label for="upi" class="font-weight-bold">Your UPI Code</label>
+                <input type="text" class="form-control" id="upi" name="upi" placeholder="Enter your UPI Code" required>
+              </div>
+              
+              <div class="form-group mb-4">
+                <label for="wu" class="font-weight-bold">Website URL to Test</label>
+                <input type="text" class="form-control" id="wu" name="wu" placeholder="e.g. www.google.com" required>
+              </div>
+
+              <div class="form-group mb-4">
+                <label for="qd" class="font-weight-bold">Requested Data (Leave default)</label>
+                <input type="text" class="form-control" id="qd" name="qd" value="name,email,mobile" required>
+              </div>
+
+              <div class="text-center">
+                <button type="submit" class="btn btn-primary" style="background-color: #007bff; border-radius:25px; padding: 10px 30px;">Verify URL Now</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../static/vendor/jquery/jquery.min.js"></script>
+  <script src="../static/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../static/assets/js/custom.js"></script>
+</body>
+</html>
